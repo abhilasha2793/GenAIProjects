@@ -1,0 +1,19 @@
+1. What is self-attention in Transformers?
+
+2. What are the main contributions of BERT?
+
+3. Explain GPT-3 architecture.
+
+4. How does RoBERTa improve BERT?
+
+5. What is DistilBERT?
+
+6. Compare BERT and GPT-3.
+
+7. Explain masked language modeling.
+
+8. What are transformer encoder layers?
+
+9. What are attention heads?
+
+10. Summarize all five research papers.

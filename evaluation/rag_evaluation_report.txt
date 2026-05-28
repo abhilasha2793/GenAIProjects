@@ -1,0 +1,125 @@
+
+QUESTION 1:
+What is self attention?
+
+ANSWER:
+an attention mechanism relating different positions of single sequence in order to compute representation of the sequence. Self-attention has been used successfully in variety of tasks including reading comprehension, abstractive summarization, textual entailment and learning task-independent sentence representations [4, 27, 28, 22].
+
+SCORE:
+1
+
+==================================================
+
+
+QUESTION 2:
+What is transformer architecture?
+
+ANSWER:
+Transformer architecture is a model architecture that is based on stacked self-attention and point-wise, fully connected layers for both the encoder and decoder, shown in the left and right halves of Figure 1, respectively.
+
+SCORE:
+1
+
+==================================================
+
+
+QUESTION 3:
+What are embeddings?
+
+ANSWER:
+Token Embeddings
+
+SCORE:
+0
+
+==================================================
+
+
+QUESTION 4:
+What is semantic retrieval?
+
+ANSWER:
+semantic retrieval is a method of retrieving sentence pairs from news headlines and other sources.
+
+SCORE:
+1
+
+==================================================
+
+
+QUESTION 5:
+What is hallucination?
+
+ANSWER:
+hallucinate
+
+SCORE:
+0
+
+==================================================
+
+
+QUESTION 6:
+What is multi-head attention?
+
+ANSWER:
+Multi-head attention allows the model to jointly attend to information from different representation subspaces at different positions.
+
+SCORE:
+1
+
+==================================================
+
+
+QUESTION 7:
+What is positional encoding?
+
+ANSWER:
+positional encodings have the same dimension dmodel as the embeddings, so that the two can be summed.
+
+SCORE:
+1
+
+==================================================
+
+
+QUESTION 8:
+Why are transformers important?
+
+ANSWER:
+Pretrained transformers improve out of distribution robustness.
+
+SCORE:
+1
+
+==================================================
+
+
+QUESTION 9:
+What is vector database?
+
+ANSWER:
+Vector database is a software that enables the user to map the location of a vector in a database.
+
+SCORE:
+1
+
+==================================================
+
+
+QUESTION 10:
+What is RAG?
+
+ANSWER:
+RAG is a random-effects generative model that learns from a random set of examples.
+
+SCORE:
+1
+
+==================================================
+
+
+
+==================================================
+FINAL EVALUATION SCORE: 0.8
+==================================================
